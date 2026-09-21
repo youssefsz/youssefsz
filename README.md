@@ -97,7 +97,7 @@ Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-s
       <h3>Invoice maker</h3>
       <p>Invoice maker mobile app for invoice generation.</p>
       <a href="https://youssef.tn/invox/" target="_blank">
-        <img src="https://youssef.tn/uploads/695d1322c8da8.png" width="280"/>
+        <img src="https://youssef.tn/_astro/invox.D2s-N58j_149ot8.webp" width="280"/>
       </a>
       <p><b>Stack:</b> Flutter, Bun, Express, PostgreSQL</p>
     </td>
@@ -105,7 +105,7 @@ Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-s
       <h3>ChartAI</h3>
       <p>Financial chart analysis mobile app with over 10,000 users.</p>
       <a href="https://youssef.tn/ChartAI/" target="_blank">
-        <img src="https://youssef.tn/uploads/685026fc7217b.png" width="280"/>
+        <img src="https://youssef.tn/_astro/chart-ai.DZeTmcBN_Zn6jv1.webp" width="280"/>
       </a>
       <p><b>Stack:</b> Flutter, Dart, Firebase, API</p>
     </td>
@@ -113,7 +113,7 @@ Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-s
       <h3>HumidScan</h3>
       <p>AI-powered mobile app for humidity detection and reports.</p>
       <a href="https://humidscan.com/" target="_blank">
-        <img src="https://youssef.tn/uploads/6964eb672c079.png" width="280"/>
+        <img src="https://youssef.tn/_astro/humidscan.BfWsCG-T_27T8ux.webp" width="280"/>
       </a>
       <p><b>Stack:</b> Flutter, Dart, Firebase, Node.js, Express, TypeScript, API</p>
     </td>
@@ -131,7 +131,7 @@ Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-s
       <h3>Widget AI Platform</h3>
       <p>AI assistant SaaS embeddable in one line with centralized dashboard management.</p>
       <a href="https://widgetai.youssef.tn/" target="_blank">
-        <img src="https://youssef.tn/uploads/69b80abf28af4.webp" width="280"/>
+        <img src="https://youssef.tn/_astro/WIdgetAI.Ne09A_lJ_yuSuN.webp" width="280"/>
       </a>
       <p><b>Stack:</b> Vite, React, TypeScript, Bun, Elysia.js, PostgreSQL</p>
     </td>
@@ -139,7 +139,7 @@ Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-s
       <h3>PDF-Tools</h3>
       <p>website for PDF conversion and generation.</p>
       <a href="https://pdf-tools.youssef.tn/" target="_blank">
-        <img src="https://youssef.tn/uploads/68ee3d1f980f5.jpg" width="280"/>
+        <img src="https://youssef.tn/_astro/speed-insight.DLqbRqJz_Z271hmf.webp" width="280"/>
       </a>
       <p><b>Stack:</b> NextJS, API, Node.js, Express, TypeScript</p>
     </td>
