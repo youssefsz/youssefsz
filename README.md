@@ -1,167 +1,67 @@
-<h1 align="center">Youssef Dhibi</h1>  
-<h3 align="center">Full Stack Mobile (Android, iOS) & Web Developer</h3>  
+# Youssef Dhibi
 
-<p align="center">
-  <a href="https://dhibi.tn">
-    <img src="https://img.shields.io/badge/Portfolio-youssef.tn-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://www.upwork.com/freelancers/~018d73a89101d4651b">
-    <img src="https://img.shields.io/badge/Upwork-Profile-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" />
-  </a>
-  <a href="mailto:me@youssef.tn">
-    <img src="https://img.shields.io/badge/Email-me@youssef.tn-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>  
+I'm a full-stack software engineer in Tunisia. I build web, mobile and desktop apps, internal tools and CLIs.
 
----
+[Portfolio](https://youssef.tn/) · [English CV](cv-md/cv-en.md) · [CV en français](cv-md/cv-fr.md) · [LinkedIn](https://www.linkedin.com/in/youssefsz) · [dhibi.ywsf@gmail.com](mailto:dhibi.ywsf@gmail.com)
 
-## About Me  
-Full-stack developer building mobile and web apps from Tunisia. 18 projects, 5-star reviews, reliable and collaborative. I deliver clean, efficient code.
+## Freelance work
 
----
+I've completed 19 jobs on Upwork since March 2025. Two examples are the Flutter interface for Chart AI, an app for analyzing financial charts, and the website for Brasserie Apostrophe in Olsene, Belgium. I'm Top Rated Plus, with a 100% Job Success score and a 5.0/5 client rating. [Upwork profile](https://www.upwork.com/freelancers/~018d73a89101d4651b)
 
-## Skills  
+## Featured projects
 
 <table>
   <tr>
-    <td><b>Programming Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
+    <td width="33%" valign="top">
+      <a href="https://looksdone.app/"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/looks-done.webp" alt="LooksDone website review demo" width="280"></a>
+      <h3><a href="https://looksdone.app/">LooksDone</a></h3>
+      <p>Turn comments left on a website into tasks with screenshots and browser details.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://ridekept.com/ai-bike-maintenance-app/"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/velocare.png" alt="VeloCare AI bike check and GPS ride map" width="280"></a>
+      <h3><a href="https://ridekept.com/ai-bike-maintenance-app/">VeloCare AI</a></h3>
+      <p>Check a bike with AI, plan maintenance and record rides with GPS on iPhone and iPad.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://youssef.tn/projects/#:~:text=E-Commerce%20Store"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/ecommerce-store.png" alt="Clothing catalog with category filters" width="280"></a>
+      <h3><a href="https://youssef.tn/projects/#:~:text=E-Commerce%20Store">E-Commerce Store</a></h3>
+      <p>Search a multilingual catalog, filter products by category and add items to a shopping bag.</p>
     </td>
   </tr>
-
   <tr>
-    <td><b>Frontend Frameworks & Libraries</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" />
+    <td valign="top">
+      <a href="https://youssef.tn/invox/"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/invox.png" alt="Invoice preview and list in Invox" width="280"></a>
+      <h3><a href="https://youssef.tn/invox/">Invox</a></h3>
+      <p>Manage clients and items, send invoices from a phone and keep track of payments.</p>
     </td>
-  </tr>
-
-  <tr>
-  <td><b>Backend Runtimes & Frameworks</b></td>
-  <td>
-    <img src="https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/Elysia.js-000000?style=flat&logo=elysia&logoColor=white" />
-  </td>
-</tr>
-
-
-  <tr>
-    <td><b>Databases & Query Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white" />
+    <td valign="top">
+      <a href="https://urlx.tn/"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/urlx.png" alt="URLX directory of link tools" width="280"></a>
+      <h3><a href="https://urlx.tn/">URLX</a></h3>
+      <p>Shorten links, generate QR codes and inspect page metadata in a browser.</p>
     </td>
-  </tr>
-
-  <tr>
-    <td><b>Dev Tools & Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-      <img src="https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>Hardware & IoT</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/RaspberryPi-A22846?style=flat&logo=raspberrypi&logoColor=white" />
+    <td valign="top">
+      <a href="https://youssef.tn/DocScanner/"><img src="https://raw.githubusercontent.com/youssefsz/Youssef-Portfolio-Website-Astro/main/src/assets/projects/docscanner.png" alt="Scanned documents and page thumbnails in DocScanner" width="280"></a>
+      <h3><a href="https://youssef.tn/DocScanner/">DocScanner</a></h3>
+      <p>Scan paper or import photos on iPhone and iPad. Offline text recognition makes the resulting PDFs searchable.</p>
     </td>
   </tr>
 </table>
 
+[All projects on youssef.tn](https://youssef.tn/projects/)
 
+## Technical skills
 
+| Area | Technologies |
+| --- | --- |
+| Programming languages | JavaScript, TypeScript, Rust, Swift, Python, PHP |
+| Web and mobile interfaces | React, Next.js, Astro, Flutter, SwiftUI |
+| Backend | Node.js, Bun, ElysiaJS, Express.js, FastAPI |
+| Databases | MySQL, PostgreSQL, Redis |
+| Development tools | Git, GitHub, Linux, pnpm, Vite |
+| Hardware | Raspberry Pi |
 
----
+## Education and languages
 
-## Featured Projects  
+I'm studying computer science at the University of Gafsa, FSGF. My coursework includes operating systems, algorithms and software engineering.
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>Invoice maker</h3>
-      <p>Invoice maker mobile app for invoice generation.</p>
-      <a href="https://youssef.tn/invox/" target="_blank">
-        <img src="https://youssef.tn/_astro/invox.D2s-N58j_149ot8.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> Flutter, Bun, Express, PostgreSQL</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>ChartAI</h3>
-      <p>Financial chart analysis mobile app with over 10,000 users.</p>
-      <a href="https://youssef.tn/ChartAI/" target="_blank">
-        <img src="https://youssef.tn/_astro/chart-ai.DZeTmcBN_Zn6jv1.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> Flutter, Dart, Firebase, API</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>HumidScan</h3>
-      <p>AI-powered mobile app for humidity detection and reports.</p>
-      <a href="https://humidscan.com/" target="_blank">
-        <img src="https://youssef.tn/_astro/humidscan.BfWsCG-T_27T8ux.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> Flutter, Dart, Firebase, Node.js, Express, TypeScript, API</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center">
-      <h3>Product Tracker</h3>
-      <p>Inventory and sales platform with real-time stock tracking and barcode workflows.</p>
-      <a href="https://product-tracker.youssef.tn/" target="_blank">
-        <img src="https://product-tracker.youssef.tn/_astro/preview.C91PEEqH_EHIMi.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> Astro, React, TypeScript, Tailwind CSS, Vite, Bun, Elysia, Drizzle ORM, PostgreSQL</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>Widget AI Platform</h3>
-      <p>AI assistant SaaS embeddable in one line with centralized dashboard management.</p>
-      <a href="https://widgetai.youssef.tn/" target="_blank">
-        <img src="https://youssef.tn/_astro/WIdgetAI.Ne09A_lJ_yuSuN.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> Vite, React, TypeScript, Bun, Elysia.js, PostgreSQL</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>PDF-Tools</h3>
-      <p>website for PDF conversion and generation.</p>
-      <a href="https://pdf-tools.youssef.tn/" target="_blank">
-        <img src="https://youssef.tn/_astro/speed-insight.DLqbRqJz_Z271hmf.webp" width="280"/>
-      </a>
-      <p><b>Stack:</b> NextJS, API, Node.js, Express, TypeScript</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Experience  
-
-- **Mar 2025 - Present** — [Upwork Freelancer](https://www.upwork.com/freelancers/~018d73a89101d4651b)  
-  Web, AI & Software Engineering  
-  Delivered full-stack and AI-powered solutions with a focus on clean code, performance, and client results.  
-  `18 Jobs` · `100% Satisfaction` · `5.0★ Rating`   
-
-- **Aug 2025 - Sep 2025** — Banking Internship, STB BANK  
-  Société Tunisienne de Banque  
-  Worked on digital banking processes and gained practical experience in financial technology and modern banking systems.  
-
----
-
-## Languages  
-- **Arabic** — Native  
-- **English** — Conversational (Upwork Verified)  
-- **French** — Basic  
+Arabic is my native language. My English is conversational, as verified by Upwork, and my French is basic.

@@ -1,87 +1,44 @@
-<h1 align="center">Youssef Dhibi</h1>
-<h3 align="center">Full Stack Mobile (Android, iOS) & Web Developer</h3>
+# Youssef Dhibi
 
-<p align="center">
-  <a href="mailto:dhibi.ywsf@gmail.com">dhibi.ywsf@gmail.com</a> &nbsp;|&nbsp; 
-  <a href="https://linkedin.com/in/youssefsz">linkedin.com/in/youssefsz</a> &nbsp;|&nbsp; 
-  <a href="https://github.com/youssefsz">github.com/youssefsz</a> &nbsp;|&nbsp; 
-  <a href="https://www.upwork.com/freelancers/youssefsz">upwork.com/youssefsz</a>
-</p>
+**Full-stack software engineer** · Web and mobile development · Tunisia
 
-<p align="center"><br/>
-  Full-stack developer building mobile and web apps from Tunisia. 17 projects, 5-star reviews, reliable and collaborative. I deliver clean, efficient code.
-</p>
+[dhibi.ywsf@gmail.com](mailto:dhibi.ywsf@gmail.com) · [youssef.tn](https://youssef.tn/) · [github.com/youssefsz](https://github.com/youssefsz) · [linkedin.com/in/youssefsz](https://www.linkedin.com/in/youssefsz)
 
-<br/>
+## Summary
 
-<div style="display: flex; gap: 40px;">
-<div style="flex: 1;">
+I'm a full-stack software engineer in Tunisia. I build web, mobile and desktop apps, internal tools and CLIs.
 
 ## Experience
 
-#### **HumidScan**
-- **Role:** Full Stack Developer
-- **Period:** Nov 2025 – Present
-- **Description:** Built the landing page (Next.js), mobile app (Flutter), and backend server (Node.js/Express), serving **500+ active users** with **1,000+ analyses monthly** at **99.9% uptime**.
-- **Link:** [https://humidscan.com/](https://humidscan.com/)
+### Freelance software engineer, Upwork
 
-#### **Solar Prime (LuxaLounge)**
-- **Role:** Front-end Developer
-- **Period:** Jan 2026 – Jan 2026
-- **Description:** Built a responsive interface using **Next.js, Node.js, and Express** to connect solar providers with pre-qualified homeowners, **generating 200+ leads monthly** and **improving conversion by 25%**.
-- **Link:** [https://luxalounge.com/](https://luxalounge.com/)
+March 2025 to present · 19 completed jobs · [Top Rated Plus](https://www.upwork.com/freelancers/~018d73a89101d4651b) · 100% Job Success · 5.0/5 client rating
 
-#### **Brasserie Apostrophe**
-- **Role:** Full Stack Developer
-- **Period:** Sep 2025 – Oct 2025
-- **Description:** Optimized front-end and back-end for a restaurant website, **achieving a 98/100 PageSpeed score** and **increasing online booking traffic by 30%**.
-- **Link:** [https://hemelslekker.be/](https://hemelslekker.be/)
+Selected client work includes the Flutter interface for [Chart AI](https://youssef.tn/ChartAI/), which lets users upload financial charts for analysis, and the website for [Brasserie Apostrophe](https://hemelslekker.be/), where diners can browse the seasonal menu.
 
-#### **Chart AI**
-- **Role:** Mobile Developer
-- **Period:** Apr 2025 – Jul 2025
-- **Description:** Developed an intuitive UI for financial chart analysis, serving over 10,000 users.
-- **Link:** [https://youssef.tn/ChartAI/](https://youssef.tn/ChartAI/)
+## Technical skills
+
+- **Web and mobile development** · TypeScript, JavaScript, React, Next.js, Astro, Dart, Flutter, Swift, SwiftUI
+- **Backend and databases** · Node.js, Express.js, Bun, ElysiaJS, FastAPI, PostgreSQL, MySQL, Redis
+- **Other languages and tools** · Python, PHP, Rust, Git, GitHub, Linux, pnpm, Vite, Raspberry Pi
+
+## Selected projects
+
+- **[LooksDone](https://looksdone.app/)** turns feedback left directly on a website into tasks. Each task includes a screenshot and details about the reviewer's browser.
+- **[Invox](https://youssef.tn/invox/)** lets freelancers create and send PDF invoices from an iPhone or iPad and see which invoices are still unpaid.
+- **[VeloCare AI](https://ridekept.com/ai-bike-maintenance-app/)** records bike rides with GPS and turns AI-assisted photo checks into maintenance tasks on iPhone and iPad.
+- **[E-Commerce Store](https://youssef.tn/projects/#:~:text=E-Commerce%20Store)** is a multilingual storefront with product search, category filters and a shopping bag.
+- **[URLX](https://urlx.tn/)** shortens links, generates QR codes and displays a web page's metadata.
+- **[DocScanner](https://youssef.tn/DocScanner/)** turns scanned pages and photos into searchable PDFs on iPhone and iPad using offline text recognition (OCR).
+
+## Education
+
+**Undergraduate studies in computer science**, University of Gafsa, FSGF · September 2024 to present<br>
+Coursework includes algorithms, operating systems and software engineering.
+
+**Baccalaureate in computer science**, Houcine Bouzaiene High School, Gafsa · June 2024<br>
+Scored 15.32/20 and ranked 623rd out of 6,004.
 
 ## Languages
 
-- **Arabic:** Native
-- **English:** Conversational (Upwork Verified)
-- **French:** Basic
-
-</div>
-<div style="flex: 1;">
-
-## Technical Skills
-
-- **Languages:** JavaScript (ES6+), TypeScript, Dart, Python, PHP
-- **Frontend:** Next.js, Flutter, Astro
-- **Backend:** Node.js, Express.js, Bun, FastAPI , Elysia.js
-- **Databases:** MySQL, PostgreSQL, Redis
-- **DevOps/Tools:** Git, GitHub, Linux, pnpm, Vite, Docker, traefik
-- **Hardware/IoT:** Raspberry Pi
-
-## Projects
-
-#### **Invoice maker**
-- **Description:** Full-stack invoicing mobile app with secure authentication and cloud backups. Developed a synchronization engine ensuring **99.9% data reliability** and **sub-100ms API response times** for managing invoices, items, and clients.
-- **Stack:** Flutter, Bun, Express, PostgreSQL
-- **Link:** [https://youssef.tn/invox/](https://youssef.tn/invox/)
-
-#### **Product Tracker**
-- **Description:** Inventory and sales management platform to organize product catalogs, keep real-time stock control, and process barcode-based sales across multiple workspaces.
-- **Stack:** Astro, React, TypeScript, Tailwind CSS, Vite, Bun, Elysia, Drizzle ORM, PostgreSQL
-- **Link:** [https://product-tracker.youssef.tn/](https://product-tracker.youssef.tn/)
-
-#### **Widget AI**
-- **Description:** AI assistant SaaS embedded with **1 script** (**1-line integration**), with custom context and centralized dashboard management.
-- **Stack:** Vite, React, TypeScript, Bun, Elysia.js, PostgreSQL
-- **Link:** [https://widgetai.youssef.tn/](https://widgetai.youssef.tn/)
-
-#### **Quran Lake**
-- **Description:** Cross-platform mobile app for prayer times and Quran audio streaming. Integrated high-performance audio management and real-time location-based API fetching, serving **100+ active users**.
-- **Stack:** Flutter, Dart, REST APIs
-- **Link:** [https://youssef.tn/quranlake/](https://youssef.tn/quranlake/)
-
-</div>
-</div>
+Arabic (native) · English (conversational, verified by Upwork) · French (basic)
